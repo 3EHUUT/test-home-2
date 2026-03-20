@@ -1,0 +1,2384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home — Modern Habitat</title>
+    <meta name="description" content="Browse the best home with expert reviews and unbeatable deals at Modern Habitat.">
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../assets/style.css">
+        <link rel="stylesheet" href="../assets/custom.css">
+    
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="container">
+            <span>🏠 Spring Refresh Sale — Up to 35% Off Top-Rated Home Essentials</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="../index.html" class="logo">
+                
+                <span class="logo-text">Modern Habitat</span>
+            </a>
+            <nav class="main-nav" id="mainNav">
+                <a href="../index.html" class="nav-link active">Home</a>
+                
+                <a href="../category/home.html" class="nav-link active">Home</a>
+                
+                <a href="../about.html" class="nav-link ">About</a>
+            </nav>
+            <div class="header-actions">
+                <button class="search-toggle" aria-label="Search" id="searchToggle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                </button>
+                <button class="mobile-menu-toggle" aria-label="Menu" id="menuToggle">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+        <!-- Search overlay -->
+        <div class="search-overlay" id="searchOverlay">
+            <div class="container">
+                <input type="text" class="search-input" placeholder="Search products..." id="searchInput" autocomplete="off">
+                <button class="search-close" id="searchClose">&times;</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="../index.html" class="mobile-nav-link">Home</a>
+        
+        <a href="../category/home.html" class="mobile-nav-link">Home</a>
+        
+        <a href="../about.html" class="mobile-nav-link">About</a>
+    </div>
+
+    <main>
+        
+<!-- Breadcrumb -->
+<nav class="breadcrumb">
+    <div class="container">
+        <a href="../index.html">Home</a>
+        <span class="sep">/</span>
+        <span>Home</span>
+    </div>
+</nav>
+
+<section class="section category-page">
+    <div class="container">
+        <div class="category-header">
+            <h1 class="page-title">Home</h1>
+            <p class="page-subtitle">40 products found</p>
+        </div>
+
+        <!-- Filters -->
+        <div class="category-filters">
+            <div class="filter-group">
+                <label>Price Range:</label>
+                <select id="priceFilter" onchange="filterProducts()">
+                    <option value="all">All Prices</option>
+                    <option value="0-50">Under $50</option>
+                    <option value="50-100">$50 — $100</option>
+                    <option value="100-200">$100 — $200</option>
+                    <option value="200-500">$200 — $500</option>
+                    <option value="500-9999">$500+</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>On Sale:</label>
+                <select id="discountFilter" onchange="filterProducts()">
+                    <option value="all">All</option>
+                    <option value="yes">On Sale Only</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Sort:</label>
+                <select id="sortFilter" onchange="sortProducts()">
+                    <option value="default">Featured</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="rating">Highest Rated</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="product-grid layout-grid" id="categoryGrid">
+            
+            <article class="product-card grid-card" data-category="home" data-price="749.99" data-rating="4.7" data-views="67000">
+    <a href="../products/dyson-v15-detect-absolute.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/dyson-v15-detect-absolute.webp" alt="Dyson V15 Detect Absolute" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Dyson</span>
+        
+        <h3 class="card-title">
+            <a href="../products/dyson-v15-detect-absolute.html">Dyson V15 Detect Absolute</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(11200)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">7</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$674.99</span>
+            <span class="price-original">$749.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">144 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">67000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Dyson%20V15%20Detect%20Absolute" class="btn btn-cta" data-track="cta" data-product-id="81" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="249.99" data-rating="4.5" data-views="134000">
+    <a href="../products/ninja-creami-deluxe.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/ninja-creami-deluxe.webp" alt="Ninja Creami Deluxe" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-20%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Ninja</span>
+        
+        <h3 class="card-title">
+            <a href="../products/ninja-creami-deluxe.html">Ninja Creami Deluxe</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(18900)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$199.99</span>
+            <span class="price-original">$249.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">47 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">134000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Ninja%20Creami%20Deluxe" class="btn btn-cta" data-track="cta" data-product-id="82" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="899.95" data-rating="4.6" data-views="45000">
+    <a href="../products/breville-barista-express-impress.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/breville-barista-express-impress.webp" alt="Breville Barista Express Impress" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-5%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Breville</span>
+        
+        <h3 class="card-title">
+            <a href="../products/breville-barista-express-impress.html">Breville Barista Express Impress</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(7800)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$854.95</span>
+            <span class="price-original">$899.95</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">127 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">45000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Breville%20Barista%20Express%20Impress" class="btn btn-cta" data-track="cta" data-product-id="83" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="799.0" data-rating="4.4" data-views="56000">
+    <a href="../products/irobot-roomba-j9.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/irobot-roomba-j9.webp" alt="iRobot Roomba j9+" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-15%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">iRobot</span>
+        
+        <h3 class="card-title">
+            <a href="../products/irobot-roomba-j9.html">iRobot Roomba j9+</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.4 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(9800)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">5</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$679.15</span>
+            <span class="price-original">$799.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">206 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">56000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=iRobot%20Roomba%20j9%2B" class="btn btn-cta" data-track="cta" data-product-id="84" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="449.99" data-rating="4.8" data-views="178000">
+    <a href="../products/kitchenaid-artisan-stand-mixer.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/kitchenaid-artisan-stand-mixer.webp" alt="KitchenAid Artisan Stand Mixer" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">KitchenAid</span>
+        
+        <h3 class="card-title">
+            <a href="../products/kitchenaid-artisan-stand-mixer.html">KitchenAid Artisan Stand Mixer</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.8 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(45000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">19</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$404.99</span>
+            <span class="price-original">$449.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">217 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">178000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=KitchenAid%20Artisan%20Stand%20Mixer" class="btn btn-cta" data-track="cta" data-product-id="85" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="89.99" data-rating="4.6" data-views="890000">
+    <a href="../products/instant-pot-duo-plus-6-quart.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/instant-pot-duo-plus-6-quart.webp" alt="Instant Pot Duo Plus 6-Quart" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-25%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Instant Pot</span>
+        
+        <h3 class="card-title">
+            <a href="../products/instant-pot-duo-plus-6-quart.html">Instant Pot Duo Plus 6-Quart</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(234000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$67.49</span>
+            <span class="price-original">$89.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">175 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">890000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Instant%20Pot%20Duo%20Plus%206-Quart" class="btn btn-cta" data-track="cta" data-product-id="86" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="179.0" data-rating="4.4" data-views="156000">
+    <a href="../products/nespresso-vertuo-next.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/nespresso-vertuo-next.webp" alt="Nespresso Vertuo Next" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-15%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Nespresso</span>
+        
+        <h3 class="card-title">
+            <a href="../products/nespresso-vertuo-next.html">Nespresso Vertuo Next</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.4 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(34500)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">15</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$152.15</span>
+            <span class="price-original">$179.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">81 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">156000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Nespresso%20Vertuo%20Next" class="btn btn-cta" data-track="cta" data-product-id="87" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="419.95" data-rating="4.9" data-views="98000">
+    <a href="../products/le-creuset-signature-dutch-oven-55qt.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/le-creuset-signature-dutch-oven-55qt.webp" alt="Le Creuset Signature Dutch Oven 5.5qt" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Le Creuset</span>
+        
+        <h3 class="card-title">
+            <a href="../products/le-creuset-signature-dutch-oven-55qt.html">Le Creuset Signature Dutch Oven 5.5qt</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.9 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(23400)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$419.95</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">39 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">98000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Le%20Creuset%20Signature%20Dutch%20Oven%205.5qt" class="btn btn-cta" data-track="cta" data-product-id="88" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="249.99" data-rating="4.6" data-views="67000">
+    <a href="../products/philips-sonicare-diamondclean-9000.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/philips-sonicare-diamondclean-9000.webp" alt="Philips Sonicare DiamondClean 9000" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-20%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Philips</span>
+        
+        <h3 class="card-title">
+            <a href="../products/philips-sonicare-diamondclean-9000.html">Philips Sonicare DiamondClean 9000</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(12300)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">7</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$199.99</span>
+            <span class="price-original">$249.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">31 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">67000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Philips%20Sonicare%20DiamondClean%209000" class="btn btn-cta" data-track="cta" data-product-id="89" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="569.99" data-rating="4.5" data-views="45000">
+    <a href="../products/dyson-purifier-hotcool-hp07.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/dyson-purifier-hotcool-hp07.webp" alt="Dyson Purifier Hot+Cool HP07" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Dyson</span>
+        
+        <h3 class="card-title">
+            <a href="../products/dyson-purifier-hotcool-hp07.html">Dyson Purifier Hot+Cool HP07</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(8900)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$512.99</span>
+            <span class="price-original">$569.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">18 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">45000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Dyson%20Purifier%20Hot%2BCool%20HP07" class="btn btn-cta" data-track="cta" data-product-id="90" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="349.95" data-rating="4.8" data-views="134000">
+    <a href="../products/vitamix-e310-explorian-blender.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/vitamix-e310-explorian-blender.webp" alt="Vitamix E310 Explorian Blender" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Vitamix</span>
+        
+        <h3 class="card-title">
+            <a href="../products/vitamix-e310-explorian-blender.html">Vitamix E310 Explorian Blender</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.8 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(34500)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$314.95</span>
+            <span class="price-original">$349.95</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">146 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">134000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Vitamix%20E310%20Explorian%20Blender" class="btn btn-cta" data-track="cta" data-product-id="91" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="499.99" data-rating="4.6" data-views="45000">
+    <a href="../products/coway-airmega-400.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/coway-airmega-400.webp" alt="Coway Airmega 400" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-15%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Coway</span>
+        
+        <h3 class="card-title">
+            <a href="../products/coway-airmega-400.html">Coway Airmega 400</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(8900)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$424.99</span>
+            <span class="price-original">$499.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">34 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">45000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Coway%20Airmega%20400" class="btn btn-cta" data-track="cta" data-product-id="92" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="129.99" data-rating="4.5" data-views="234000">
+    <a href="../products/philips-hue-starter-kit-3-bulbs-bridge.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/philips-hue-starter-kit-3-bulbs-bridge.webp" alt="Philips Hue Starter Kit (3 bulbs + bridge)" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Philips</span>
+        
+        <h3 class="card-title">
+            <a href="../products/philips-hue-starter-kit-3-bulbs-bridge.html">Philips Hue Starter Kit (3 bulbs + bridge)</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(67000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$116.99</span>
+            <span class="price-original">$129.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">82 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">234000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Philips%20Hue%20Starter%20Kit%20%283%20bulbs%20%2B%20bridge%29" class="btn btn-cta" data-track="cta" data-product-id="93" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="449.99" data-rating="4.3" data-views="34000">
+    <a href="../products/irobot-braava-jet-m6.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/irobot-braava-jet-m6.webp" alt="iRobot Braava Jet m6" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-20%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">iRobot</span>
+        
+        <h3 class="card-title">
+            <a href="../products/irobot-braava-jet-m6.html">iRobot Braava Jet m6</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.3 out of 5">
+                
+                
+                ★★★★<span class="star-empty">★</span>
+            </div>
+            <span class="review-count">(6700)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">19</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$359.99</span>
+            <span class="price-original">$449.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">76 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">34000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=iRobot%20Braava%20Jet%20m6" class="btn btn-cta" data-track="cta" data-product-id="94" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="35.0" data-rating="4.7" data-views="456000">
+    <a href="../products/yeti-rambler-20oz-tumbler.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/yeti-rambler-20oz-tumbler.webp" alt="Yeti Rambler 20oz Tumbler" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Yeti</span>
+        
+        <h3 class="card-title">
+            <a href="../products/yeti-rambler-20oz-tumbler.html">Yeti Rambler 20oz Tumbler</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(89000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">9</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$35.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">175 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">456000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Yeti%20Rambler%2020oz%20Tumbler" class="btn btn-cta" data-track="cta" data-product-id="95" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="359.99" data-rating="4.8" data-views="56000">
+    <a href="../products/staub-cast-iron-cocotte-4qt.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/staub-cast-iron-cocotte-4qt.webp" alt="Staub Cast Iron Cocotte 4qt" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Staub</span>
+        
+        <h3 class="card-title">
+            <a href="../products/staub-cast-iron-cocotte-4qt.html">Staub Cast Iron Cocotte 4qt</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.8 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(11200)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">5</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$359.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">213 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">56000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Staub%20Cast%20Iron%20Cocotte%204qt" class="btn btn-cta" data-track="cta" data-product-id="96" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="3299.0" data-rating="4.4" data-views="23000">
+    <a href="../products/samsung-bespoke-ai-family-hub-fridge.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/samsung-bespoke-ai-family-hub-fridge.webp" alt="Samsung Bespoke AI Family Hub Fridge" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-5%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Samsung</span>
+        
+        <h3 class="card-title">
+            <a href="../products/samsung-bespoke-ai-family-hub-fridge.html">Samsung Bespoke AI Family Hub Fridge</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.4 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(3400)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">17</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$3134.05</span>
+            <span class="price-original">$3299.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">133 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">23000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Samsung%20Bespoke%20AI%20Family%20Hub%20Fridge" class="btn btn-cta" data-track="cta" data-product-id="97" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="499.99" data-rating="4.4" data-views="78000">
+    <a href="../products/shark-ai-ultra-robot-vacuum.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/shark-ai-ultra-robot-vacuum.webp" alt="Shark AI Ultra Robot Vacuum" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-20%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Shark</span>
+        
+        <h3 class="card-title">
+            <a href="../products/shark-ai-ultra-robot-vacuum.html">Shark AI Ultra Robot Vacuum</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.4 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(15600)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">9</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$399.99</span>
+            <span class="price-original">$499.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">51 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">78000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Shark%20AI%20Ultra%20Robot%20Vacuum" class="btn btn-cta" data-track="cta" data-product-id="98" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="165.0" data-rating="4.7" data-views="98000">
+    <a href="../products/fellow-stagg-ekg-electric-kettle.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/fellow-stagg-ekg-electric-kettle.webp" alt="Fellow Stagg EKG Electric Kettle" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Fellow</span>
+        
+        <h3 class="card-title">
+            <a href="../products/fellow-stagg-ekg-electric-kettle.html">Fellow Stagg EKG Electric Kettle</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(23400)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$165.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">112 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">98000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Fellow%20Stagg%20EKG%20Electric%20Kettle" class="btn btn-cta" data-track="cta" data-product-id="99" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="1099.99" data-rating="4.6" data-views="56000">
+    <a href="../products/hisense-u8n-65-mini-led-tv.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/hisense-u8n-65-mini-led-tv.webp" alt="Hisense U8N 65" Mini-LED TV" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-15%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Hisense</span>
+        
+        <h3 class="card-title">
+            <a href="../products/hisense-u8n-65-mini-led-tv.html">Hisense U8N 65" Mini-LED TV</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(8900)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">5</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$934.99</span>
+            <span class="price-original">$1099.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">68 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">56000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Hisense%20U8N%2065%22%20Mini-LED%20TV" class="btn btn-cta" data-track="cta" data-product-id="100" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="499.0" data-rating="4.7" data-views="56000">
+    <a href="../products/theragun-pro-plus.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/theragun-pro-plus.webp" alt="Theragun Pro Plus" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Therabody</span>
+        
+        <h3 class="card-title">
+            <a href="../products/theragun-pro-plus.html">Theragun Pro Plus</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(8900)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">5</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$449.10</span>
+            <span class="price-original">$499.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">210 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">56000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Theragun%20Pro%20Plus" class="btn btn-cta" data-track="cta" data-product-id="101" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="149.95" data-rating="4.3" data-views="112000">
+    <a href="../products/ember-temperature-control-mug-2.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/ember-temperature-control-mug-2.webp" alt="Ember Temperature Control Mug 2" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Ember</span>
+        
+        <h3 class="card-title">
+            <a href="../products/ember-temperature-control-mug-2.html">Ember Temperature Control Mug 2</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.3 out of 5">
+                
+                
+                ★★★★<span class="star-empty">★</span>
+            </div>
+            <span class="review-count">(23400)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">7</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$149.95</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">22 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">112000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Ember%20Temperature%20Control%20Mug%202" class="btn btn-cta" data-track="cta" data-product-id="102" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="399.0" data-rating="4.5" data-views="156000">
+    <a href="../products/cricut-maker-3.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/cricut-maker-3.webp" alt="Cricut Maker 3" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Cricut</span>
+        
+        <h3 class="card-title">
+            <a href="../products/cricut-maker-3.html">Cricut Maker 3</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(34500)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">15</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$359.10</span>
+            <span class="price-original">$399.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">129 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">156000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Cricut%20Maker%203" class="btn btn-cta" data-track="cta" data-product-id="103" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="899.99" data-rating="4.5" data-views="34000">
+    <a href="../products/dreame-l20-ultra-robot-vacuum.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/dreame-l20-ultra-robot-vacuum.webp" alt="Dreame L20 Ultra Robot Vacuum" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-15%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Dreame</span>
+        
+        <h3 class="card-title">
+            <a href="../products/dreame-l20-ultra-robot-vacuum.html">Dreame L20 Ultra Robot Vacuum</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(6700)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">19</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$764.99</span>
+            <span class="price-original">$899.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">186 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">34000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Dreame%20L20%20Ultra%20Robot%20Vacuum" class="btn btn-cta" data-track="cta" data-product-id="104" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="559.0" data-rating="4.6" data-views="98000">
+    <a href="../products/weber-spirit-ii-e-310-gas-grill.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/weber-spirit-ii-e-310-gas-grill.webp" alt="Weber Spirit II E-310 Gas Grill" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Weber</span>
+        
+        <h3 class="card-title">
+            <a href="../products/weber-spirit-ii-e-310-gas-grill.html">Weber Spirit II E-310 Gas Grill</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(23400)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$503.10</span>
+            <span class="price-original">$559.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">240 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">98000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Weber%20Spirit%20II%20E-310%20Gas%20Grill" class="btn btn-cta" data-track="cta" data-product-id="105" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="449.0" data-rating="4.6" data-views="89000">
+    <a href="../products/sonos-beam-gen-2-soundbar.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/sonos-beam-gen-2-soundbar.webp" alt="Sonos Beam Gen 2 Soundbar" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Sonos</span>
+        
+        <h3 class="card-title">
+            <a href="../products/sonos-beam-gen-2-soundbar.html">Sonos Beam Gen 2 Soundbar</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(15600)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$404.10</span>
+            <span class="price-original">$449.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">159 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">89000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Sonos%20Beam%20Gen%202%20Soundbar" class="btn btn-cta" data-track="cta" data-product-id="106" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="399.95" data-rating="4.7" data-views="78000">
+    <a href="../products/breville-smart-oven-air-fryer-pro.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/breville-smart-oven-air-fryer-pro.webp" alt="Breville Smart Oven Air Fryer Pro" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-5%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Breville</span>
+        
+        <h3 class="card-title">
+            <a href="../products/breville-smart-oven-air-fryer-pro.html">Breville Smart Oven Air Fryer Pro</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(15600)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">9</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$379.95</span>
+            <span class="price-original">$399.95</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">201 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">78000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Breville%20Smart%20Oven%20Air%20Fryer%20Pro" class="btn btn-cta" data-track="cta" data-product-id="107" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="44.95" data-rating="4.8" data-views="234000">
+    <a href="../products/hydro-flask-wide-mouth-32oz.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/hydro-flask-wide-mouth-32oz.webp" alt="Hydro Flask Wide Mouth 32oz" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-15%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Hydro Flask</span>
+        
+        <h3 class="card-title">
+            <a href="../products/hydro-flask-wide-mouth-32oz.html">Hydro Flask Wide Mouth 32oz</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.8 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(56000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$38.21</span>
+            <span class="price-original">$44.95</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">52 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">234000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Hydro%20Flask%20Wide%20Mouth%2032oz" class="btn btn-cta" data-track="cta" data-product-id="108" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="599.99" data-rating="4.5" data-views="67000">
+    <a href="../products/tineco-floor-one-s7-pro.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/tineco-floor-one-s7-pro.webp" alt="Tineco Floor One S7 Pro" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-15%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Tineco</span>
+        
+        <h3 class="card-title">
+            <a href="../products/tineco-floor-one-s7-pro.html">Tineco Floor One S7 Pro</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(11200)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">7</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$509.99</span>
+            <span class="price-original">$599.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">135 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">67000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Tineco%20Floor%20One%20S7%20Pro" class="btn btn-cta" data-track="cta" data-product-id="109" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="599.0" data-rating="4.7" data-views="45000">
+    <a href="../products/ooni-koda-16-gas-pizza-oven.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/ooni-koda-16-gas-pizza-oven.webp" alt="Ooni Koda 16 Gas Pizza Oven" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-5%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Ooni</span>
+        
+        <h3 class="card-title">
+            <a href="../products/ooni-koda-16-gas-pizza-oven.html">Ooni Koda 16 Gas Pizza Oven</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.7 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(8900)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$569.05</span>
+            <span class="price-original">$599.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">227 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">45000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Ooni%20Koda%2016%20Gas%20Pizza%20Oven" class="btn btn-cta" data-track="cta" data-product-id="110" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="379.0" data-rating="4.4" data-views="67000">
+    <a href="../products/nespresso-lattissima-one.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/nespresso-lattissima-one.webp" alt="Nespresso Lattissima One" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Nespresso</span>
+        
+        <h3 class="card-title">
+            <a href="../products/nespresso-lattissima-one.html">Nespresso Lattissima One</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.4 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(12300)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">7</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$341.10</span>
+            <span class="price-original">$379.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">105 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">67000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Nespresso%20Lattissima%20One" class="btn btn-cta" data-track="cta" data-product-id="111" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="1796.99" data-rating="4.8" data-views="89000">
+    <a href="../products/lg-c4-65-oled-tv.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/lg-c4-65-oled-tv.webp" alt="LG C4 65" OLED TV" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">LG</span>
+        
+        <h3 class="card-title">
+            <a href="../products/lg-c4-65-oled-tv.html">LG C4 65" OLED TV</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.8 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(15600)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$1617.29</span>
+            <span class="price-original">$1796.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">66 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">89000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=LG%20C4%2065%22%20OLED%20TV" class="btn btn-cta" data-track="cta" data-product-id="112" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="899.0" data-rating="4.8" data-views="34000">
+    <a href="../products/miele-complete-c3-vacuum.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/miele-complete-c3-vacuum.webp" alt="Miele Complete C3 Vacuum" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Miele</span>
+        
+        <h3 class="card-title">
+            <a href="../products/miele-complete-c3-vacuum.html">Miele Complete C3 Vacuum</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.8 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(6700)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">19</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$899.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">37 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">34000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Miele%20Complete%20C3%20Vacuum" class="btn btn-cta" data-track="cta" data-product-id="113" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="369.99" data-rating="4.5" data-views="134000">
+    <a href="../products/ninja-woodfire-outdoor-grill.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/ninja-woodfire-outdoor-grill.webp" alt="Ninja Woodfire Outdoor Grill" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-15%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Ninja</span>
+        
+        <h3 class="card-title">
+            <a href="../products/ninja-woodfire-outdoor-grill.html">Ninja Woodfire Outdoor Grill</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(23400)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">11</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$314.49</span>
+            <span class="price-original">$369.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">194 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">134000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Ninja%20Woodfire%20Outdoor%20Grill" class="btn btn-cta" data-track="cta" data-product-id="114" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="199.99" data-rating="4.4" data-views="234000">
+    <a href="../products/ring-video-doorbell-4.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/ring-video-doorbell-4.webp" alt="Ring Video Doorbell 4" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-15%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Ring</span>
+        
+        <h3 class="card-title">
+            <a href="../products/ring-video-doorbell-4.html">Ring Video Doorbell 4</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.4 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(45000)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$169.99</span>
+            <span class="price-original">$199.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">54 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">234000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Ring%20Video%20Doorbell%204" class="btn btn-cta" data-track="cta" data-product-id="115" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="149.99" data-rating="4.6" data-views="23000">
+    <a href="../products/zwilling-enfinigy-toaster-4-slot.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/zwilling-enfinigy-toaster-4-slot.webp" alt="Zwilling Enfinigy Toaster 4-Slot" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Zwilling</span>
+        
+        <h3 class="card-title">
+            <a href="../products/zwilling-enfinigy-toaster-4-slot.html">Zwilling Enfinigy Toaster 4-Slot</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.6 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(5600)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">17</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$134.99</span>
+            <span class="price-original">$149.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">141 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">23000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Zwilling%20Enfinigy%20Toaster%204-Slot" class="btn btn-cta" data-track="cta" data-product-id="116" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="1199.99" data-rating="4.4" data-views="45000">
+    <a href="../products/ecovacs-deebot-x2-omni.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/ecovacs-deebot-x2-omni.webp" alt="Ecovacs Deebot X2 Omni" loading="lazy" width="400" height="400">
+            
+            <span class="card-badge">-10%</span>
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Ecovacs</span>
+        
+        <h3 class="card-title">
+            <a href="../products/ecovacs-deebot-x2-omni.html">Ecovacs Deebot X2 Omni</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.4 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(8900)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">3</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$1079.99</span>
+            <span class="price-original">$1199.99</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">238 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">45000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Ecovacs%20Deebot%20X2%20Omni" class="btn btn-cta" data-track="cta" data-product-id="117" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="1999.0" data-rating="4.4" data-views="23000">
+    <a href="../products/smeg-50s-style-retro-refrigerator.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/smeg-50s-style-retro-refrigerator.webp" alt="Smeg 50s Style Retro Refrigerator" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Smeg</span>
+        
+        <h3 class="card-title">
+            <a href="../products/smeg-50s-style-retro-refrigerator.html">Smeg 50s Style Retro Refrigerator</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.4 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(4500)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">17</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$1999.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">75 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">23000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Smeg%2050s%20Style%20Retro%20Refrigerator" class="btn btn-cta" data-track="cta" data-product-id="118" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="299.0" data-rating="4.5" data-views="56000">
+    <a href="../products/balmuda-the-toaster.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/balmuda-the-toaster.webp" alt="Balmuda The Toaster" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Balmuda</span>
+        
+        <h3 class="card-title">
+            <a href="../products/balmuda-the-toaster.html">Balmuda The Toaster</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.5 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(11200)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">5</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$299.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">143 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">56000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Balmuda%20The%20Toaster" class="btn btn-cta" data-track="cta" data-product-id="119" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+            <article class="product-card grid-card" data-category="home" data-price="349.0" data-rating="4.8" data-views="56000">
+    <a href="../products/moccamaster-kbgv-select-coffee-brewer.html" class="card-image-link">
+        <div class="card-image-wrapper">
+            
+            <img src="../assets/images/products/moccamaster-kbgv-select-coffee-brewer.webp" alt="Moccamaster KBGV Select Coffee Brewer" loading="lazy" width="400" height="400">
+            
+            <div class="card-quick-view">Quick View</div>
+        </div>
+    </a>
+    <div class="card-body">
+        
+        <span class="card-brand">Technivorm</span>
+        
+        <h3 class="card-title">
+            <a href="../products/moccamaster-kbgv-select-coffee-brewer.html">Moccamaster KBGV Select Coffee Brewer</a>
+        </h3>
+        <div class="card-rating">
+            <div class="stars" title="4.8 out of 5">
+                
+                
+                ★★★★★
+            </div>
+            <span class="review-count">(11200)</span>
+        </div>
+
+        <div class="card-viewers" data-min="2" data-max="25">
+            <span class="viewer-dot"></span>
+            <span class="viewer-count">5</span> viewing now
+        </div>
+
+        <div class="card-price">
+            
+            <span class="price-current">$349.00</span>
+            
+            <p class="card-price-disclaimer">Price on seller's site may differ</p>
+        </div>
+
+        
+        <div class="card-sold-badge">121 sold this week</div>
+        
+
+        <div class="card-popularity">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span class="card-view-count">56000</span> views
+        </div>
+
+        <a href="https://www.aliexpress.com/wholesale?SearchText=Moccamaster%20KBGV%20Select%20Coffee%20Brewer" class="btn btn-cta" data-track="cta" data-product-id="120" target="_blank" rel="noopener noreferrer">
+            View Deal →
+        </a>
+    </div>
+</article>
+            
+        </div>
+
+        <!-- Pagination (B3 spec) -->
+        
+
+        <!-- Banner -->
+        
+    </div>
+</section>
+
+    </main>
+
+    <!-- Trust Badges -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                    <div>
+                        <strong>Free Shipping</strong>
+                        <span>On orders over $50</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    <div>
+                        <strong>Secure Payment</strong>
+                        <span>100% protected</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    <div>
+                        <strong>24/7 Support</strong>
+                        <span>Dedicated assistance</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                    <div>
+                        <strong>Best Prices</strong>
+                        <span>Guaranteed deals</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="../index.html" class="footer-logo">Modern Habitat</a>
+                    <p class="footer-desc">Contemporary living essentials</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    
+                    <a href="../category/home.html">Home</a>
+                    
+                </div>
+                <div class="footer-col">
+                    <h4>Info</h4>
+                    <a href="../about.html">About Us</a>
+                    <a href="../terms.html">Terms of Service</a>
+                    <a href="../privacy.html">Privacy Policy</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Discover</h4>
+                    <a href="../index.html">Featured Products</a>
+                    
+                    <a href="../category/home.html">Best Home</a>
+                    
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Modern Habitat. All rights reserved.</p>
+                <p class="disclaimer">Prices shown are approximate. Actual prices on the seller's website may differ. We earn affiliate commissions from qualifying purchases.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookieBanner">
+        <p>We use cookies to improve your experience. By continuing, you agree to our <a href="../privacy.html">Privacy Policy</a>.</p>
+        <button onclick="acceptCookies()">Accept</button>
+    </div>
+
+    
+    <script src="../assets/main.js"></script>
+    
+</body>
+</html>
